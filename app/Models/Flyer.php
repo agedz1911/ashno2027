@@ -14,4 +14,9 @@ class Flyer extends Model
         'is_active',
         'no_urut'
     ];
+
+    public function registrations()
+    {
+        return $this->hasMany(Registration::class);
+    }
 }

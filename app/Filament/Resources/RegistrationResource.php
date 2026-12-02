@@ -63,6 +63,9 @@ class RegistrationResource extends Resource
                 Toggle::make('is_Active')
                     ->default(true)
                     ->inline(),
+                Select::make('flyer_id')
+                    ->relationship('flyer', 'title')
+                    ->nullable(),
                 MarkdownEditor::make('description')
                     ->columnSpanFull()
             ]);

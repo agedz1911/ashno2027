@@ -19,5 +19,11 @@ class Registration extends Model
         'date_onsite',
         'subtitle',
         'description',
+        'flyer_id',
     ];
+
+    public function flyer()
+    {
+        return $this->belongsTo(Flyer::class);
+    }
 }

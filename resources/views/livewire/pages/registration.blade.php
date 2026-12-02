@@ -122,11 +122,32 @@
                                     @endif
                                 </div>
                                 {!! str($regForeign->description)->markdown()->sanitizeHtml() !!}
-                                <div class="mt-6">
+                                <div class="mt-6 flex justify-between gap-2">
                                     <a href="https://expo.virconex-id.com/registration/ashno2027"
-                                        class="btn hover:bg-[#C0809A]  rounded-xl mb-3 btn-block"><i
+                                        class="btn hover:bg-[#C0809A]  rounded-xl mb-3 "><i
                                             class="fa-solid fa-list mx-3"></i>Register Now!</a>
+                                    @if (filled($regForeign->flyer_id) && $regForeign->flyer)
+                                    <button
+                                        onclick="document.getElementById('openModal{{ $regForeign->id }}').showModal()"
+                                        class="btn bg-[#C0809A]  rounded-xl mb-3 "><i
+                                            class="fa-solid fa-eye mx-3"></i>Read More</button>
+                                    @endif
                                 </div>
+                                @if (filled($regForeign->flyer_id) && $regForeign->flyer)
+                                <dialog id="openModal{{ $regForeign->id }}" class="modal">
+                                    <div class="modal-box py-4 w-11/12 max-w-5xl bg-gray-900">
+                                        <h3 class="text-lg font-bold text-white">{{$regForeign->flyer->title ?? 'No
+                                            Title'}}</h3>
+                                        {!! str($regForeign->flyer->description ?? '')->markdown()->sanitizeHtml() !!}
+                                        <div class="modal-action">
+                                            <form method="dialog">
+                                                <!-- if there is a button in form, it will close the modal -->
+                                                <button class="btn">Close</button>
+                                            </form>
+                                        </div>
+                                    </div>
+                                </dialog>
+                                @endif
                             </div>
                         </div>
                         @endif
@@ -244,11 +265,47 @@
                                     @endif
                                 </div>
                                 {!! str($regLocal->description)->markdown()->sanitizeHtml() !!}
-                                <div class="mt-6">
+                                <div class="mt-6 flex justify-between gap-2">
                                     <a href="https://expo.virconex-id.com/registration/ashno2027"
-                                        class="btn hover:bg-[#C0809A]  rounded-xl mb-3 btn-block"><i
+                                        class="btn hover:bg-[#C0809A]  rounded-xl mb-3"><i
                                             class="fa-solid fa-list mx-3"></i>Register Now!</a>
+                                    @if (filled($regLocal->flyer_id) && $regLocal->flyer)
+                                    <button
+                                        onclick="document.getElementById('openModal{{ $regLocal->id }}').showModal()"
+                                        class="btn bg-[#C0809A]  rounded-xl mb-3 "><i
+                                            class="fa-solid fa-eye mx-3"></i>Read More</button>
+                                    @endif
+                                    @if (filled($regLocal->flyer_id) && $regLocal->flyer)
+                                    <dialog id="openModal{{ $regLocal->id }}" class="modal">
+                                        <div class="modal-box py-4 w-11/12 max-w-5xl bg-gray-900">
+                                            <h3 class="text-lg font-bold text-white">{{$regLocal->flyer->title ?? 'No
+                                                Title'}}</h3>
+                                            {!! str($regLocal->flyer->description ?? '')->markdown()->sanitizeHtml() !!}
+                                            <div class="modal-action">
+                                                <form method="dialog">
+                                                    <!-- if there is a button in form, it will close the modal -->
+                                                    <button class="btn">Close</button>
+                                                </form>
+                                            </div>
+                                        </div>
+                                    </dialog>
+                                    @endif
                                 </div>
+                                @if (filled($regForeign->flyer_id) && $regForeign->flyer)
+                                <dialog id="openModal{{ $regForeign->id }}" class="modal">
+                                    <div class="modal-box py-4 w-11/12 max-w-5xl bg-gray-900">
+                                        <h3 class="text-lg font-bold text-white">{{$regForeign->flyer->title ?? 'No
+                                            Title'}}</h3>
+                                        {!! str($regForeign->flyer->description ?? '')->markdown()->sanitizeHtml() !!}
+                                        <div class="modal-action">
+                                            <form method="dialog">
+                                                <!-- if there is a button in form, it will close the modal -->
+                                                <button class="btn">Close</button>
+                                            </form>
+                                        </div>
+                                    </div>
+                                </dialog>
+                                @endif
                             </div>
                         </div>
                         @endif
