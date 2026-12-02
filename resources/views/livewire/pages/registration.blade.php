@@ -21,7 +21,7 @@
                 <div class="pb-6 text-gray-500">
                     @foreach ($uniqueForeigns as $category)
                     @if ($category == 'symposium')
-                    <h2 class="uppercase font-semibold text-[#C0809A]mb-2 mt-5">{{$category}}</h2>
+                    <h2 class="uppercase font-semibold text-[#C0809A] mb-2 mt-5">{{$category}}</h2>
                     <div class="relative overflow-x-auto shadow sm:rounded-lg ">
                         <table class="w-full text-sm text-left rtl:text-right text-gray-500 ">
                             <thead class=" text-white uppercase text-center bg-[#C0809A] ">
@@ -79,7 +79,7 @@
                     </div>
 
                     @elseif ($category == 'workshop')
-                    <h2 class="uppercase font-semibold text-[#C0809A]mb-2 mt-5">{{$category}}</h2>
+                    <h2 class="uppercase font-semibold text-[#C0809A] mb-2 mt-5">{{$category}}</h2>
                     <div class="grid lg:grid-cols-3 md:grid-cols-2 grid-cols-1 gap-4">
                         @foreach ($regForeigns as $regForeign)
                         @if ($regForeign->category_reg == $category)
@@ -154,7 +154,7 @@
                         @endforeach
                     </div>
                     @else
-                    <h2 class="uppercase font-semibold text-[#C0809A]mb-2 mt-5">{{$category}}</h2>
+                    <h2 class="uppercase font-semibold text-[#C0809A] mb-2 mt-5">{{$category}}</h2>
                     <p class="text-center mt-5">No registration information available.</p>
                     @endif
                     @endforeach
@@ -168,7 +168,7 @@
                 <div class="pb-6 text-gray-500">
                     @foreach ($uniqueLocals as $category)
                     @if ($category == 'symposium')
-                    <h2 class="uppercase font-semibold text-[#C0809A]mb-2 mt-5">{{$category}}</h2>
+                    <h2 class="uppercase font-semibold text-[#C0809A] mb-2 mt-5">{{$category}}</h2>
                     <div class="relative overflow-x-auto shadow sm:rounded-lg ">
                         <table class="w-full text-sm text-left rtl:text-right text-gray-500 ">
                             <thead class=" text-white uppercase text-center bg-[#C0809A] ">
@@ -222,7 +222,7 @@
                         </div>
                     </div>
                     @elseif ($category == 'workshop')
-                    <h2 class="uppercase font-semibold text-[#C0809A]mb-2 mt-5">{{$category}}</h2>
+                    <h2 class="uppercase font-semibold text-[#C0809A] mb-2 mt-5">{{$category}}</h2>
                     <div class="grid lg:grid-cols-3 md:grid-cols-2 grid-cols-1 gap-4">
                         @foreach ($regLocals as $regLocal)
                         @if ($regLocal->category_reg == $category)
@@ -312,13 +312,20 @@
                         @endforeach
                     </div>
                     @else
-                    <h2 class="uppercase font-semibold text-[#C0809A]mb-2 mt-5">{{$category}}</h2>
+                    <h2 class="uppercase font-semibold text-[#C0809A] mb-2 mt-5">{{$category}}</h2>
                     <p class="text-sm text-gray-500">No registration information available for this category.</p>
                     @endif
                     @endforeach
 
                 </div>
             </div>
+        </div>
+        <div>
+            <h2 class="uppercase font-semibold text-[#C0809A] mb-2 mt-5">Group Registrations (10+ Participants):</h2>
+            <p class="text-sm text-gray-500">
+                Enjoy special discounted rates when registering as a group in a single payment.
+            </p>
+            <a onclick="contact.showModal()" class="text-sm hover:underline hover:text-[#C0809A] hover:cursor-pointer">Contact our secretariat for details </a>
         </div>
 
     </section>
@@ -349,7 +356,7 @@
 {{-- <div class="pb-6 text-gray-500">
     @foreach ($uniqueLocals as $category)
     @if ($category == 'symposium')
-    <h2 class="uppercase font-semibold text-[#C0809A]mb-2 mt-5">{{$category}}</h2>
+    <h2 class="uppercase font-semibold text-[#C0809A] mb-2 mt-5">{{$category}}</h2>
     <div class="relative overflow-x-auto shadow sm:rounded-lg ">
         <table class="w-full text-sm text-left rtl:text-right text-gray-500 ">
             <thead class=" text-white uppercase text-center bg-[#C0809A] ">
