@@ -100,6 +100,13 @@
                                 @endif
                             </div>
                         </div>
+                        @if ($faculty->description)
+                        <div class="w-full mb-10 pb-5 border-b border-dashed border-gray-800">
+                            <p class="text-sm text-gray-500 text-justify">
+                                {{ $faculty->description }}
+                            </p>
+                        </div>
+                        @endif
                         @if ($faculty->scheduleSessions->isNotEmpty())
                         <p class="text-lg font-medium text-gray-700">Session as Moderator</p>
                         <div class="border-t pt-5">
