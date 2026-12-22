@@ -1,846 +1,221 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="corporate">
+<html lang="en" data-theme="light">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ASHNO 2027 | Abstract Submission Rules & Guidelines</title>
-    <!-- Tailwind CSS & DaisyUI CDN -->
-    <link href="https://cdn.jsdelivr.net/npm/daisyui@4.12.14/dist/full.min.css" rel="stylesheet" type="text/css" />
-    <script src="https://cdn.tailwindcss.com"></script>
-    <!-- Google Fonts: Inter -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-    <!-- FontAwesome 6 CDN -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    fontFamily: {
-                        sans: ['Inter', 'sans-serif'],
-                    },
-                    colors: {
-                        brand: {
-                            navy: '#0E1E41',
-                            navyDark: '#09142C',
-                            navyLight: '#172E5E',
-                            steel: '#4E6690',
-                            steelLight: '#6A83AD',
-                            steelSoft: '#EEF2F8',
-                            mauve: '#C0809A',
-                            mauveDark: '#A6647F',
-                            mauveSoft: '#FAF2F5',
-                        }
-                    }
-                }
-            }
-        }
-    </script>
-    <style>
-        :root, [data-theme="corporate"] {
-            --p: 221 64% 15%;       /* #0E1E41 Deep Midnight Navy */
-            --pc: 0 0% 100%;
-            --s: 336 34% 63%;       /* #C0809A Dusty Rose / Mauve */
-            --sc: 0 0% 100%;
-            --a: 218 30% 44%;       /* #4E6690 Slate Steel Blue */
-            --ac: 0 0% 100%;
-            --n: 221 64% 15%;
-            --nc: 0 0% 100%;
-            --b1: 0 0% 100%;
-            --b2: 216 33% 97%;
-            --b3: 217 24% 91%;
-        }
-        html {
-            scroll-behavior: smooth;
-        }
-        /* Custom subtle scrollbar */
-        ::-webkit-scrollbar {
-            width: 8px;
-        }
-        ::-webkit-scrollbar-track {
-            background: #f1f5f9;
-        }
-        ::-webkit-scrollbar-thumb {
-            background: #4E6690;
-            border-radius: 4px;
-        }
-        ::-webkit-scrollbar-thumb:hover {
-            background: #0E1E41;
-        }
-        /* Subtle CSS Grid Pattern replacing inline SVG */
-        .hero-grid-bg {
-            background-image: linear-gradient(to right, rgba(255, 255, 255, 0.06) 1px, transparent 1px),
-                              linear-gradient(to bottom, rgba(255, 255, 255, 0.06) 1px, transparent 1px);
-            background-size: 40px 40px;
-        }
-    </style>
-</head>
-<body class="bg-[#F5F7FA] text-slate-800 font-sans antialiased selection:bg-[#C0809A] selection:text-white">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ASHNO 2027 - Call for Faculty</title>
+  
+  <!-- Tailwind CSS & daisyUI CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@4.12.10/dist/full.min.css" rel="stylesheet" type="text/css" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Google Fonts (Montserrat & Inter) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@600;700;800;900&display=swap" rel="stylesheet">
 
-    <!-- Toast Notification for Copy Action -->
-    <div id="copyToast" class="toast toast-top toast-end z-50 hidden transition-all duration-300">
-        <div class="alert bg-[#0E1E41] text-white border border-[#C0809A]/50 shadow-xl rounded-xl flex items-center gap-2.5">
-            <i class="fa-solid fa-circle-check text-lg text-[#C0809A]"></i>
-            <span class="font-medium text-sm">Email copied to clipboard!</span>
-        </div>
+  <!-- Font Awesome untuk Ikon -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'ashno-navy': '#1a1b5c',
+            'ashno-purple': '#5b5678',
+            'ashno-rose': '#a8788a',
+            'ashno-bg': '#f4eee8',
+          },
+          fontFamily: {
+            'heading': ['Montserrat', 'sans-serif'],
+            'body': ['Inter', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    /* Efek background gradasi halus menyerupai flyer asli */
+    .flyer-bg {
+      background: linear-gradient(135deg, #f7f1eb 0%, #efe6df 55%, #d6cad4 100%);
+    }
+  </style>
+</head>
+<body class="bg-gray-200 min-h-screen flex items-center justify-center p-4 font-body">
+
+  <!-- Container Flyer (Rasio Portrait mendekati A4 / Poster) -->
+  <div class="relative w-full max-w-[850px] flyer-bg shadow-2xl overflow-hidden text-gray-800">
+    
+    <!-- Background Image Kanan (Ganti URL ini dengan gambar anatomi/wajah asli Anda) -->
+    <div class="absolute right-0 top-0 bottom-0 w-1/2 pointer-events-none opacity-90 hidden sm:block">
+      <!-- Placeholder visual dengan gradient mask agar menyatu mulus dengan latar kiri -->
+      <div class="w-full h-full bg-gradient-to-l from-ashno-navy/20 via-ashno-rose/20 to-transparent"
+           style="background-image: url('https://placehold.co/450x1050/dcd2da/5b5678?text=Anatomy+Artwork\n%26+Surabaya+Monument'); background-size: cover; background-position: center; -webkit-mask-image: linear-gradient(to left, rgba(0,0,0,1) 60%, rgba(0,0,0,0) 100%); mask-image: linear-gradient(to left, rgba(0,0,0,1) 60%, rgba(0,0,0,0) 100%);">
+      </div>
     </div>
 
-    <!-- Sticky Top Navigation Bar -->
-    <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200/90 shadow-sm">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="navbar px-0 min-h-[4rem]">
-                <div class="navbar-start">
-                    <div class="dropdown lg:hidden">
-                        <div tabindex="0" role="button" class="btn btn-ghost btn-circle mr-2">
-                            <i class="fa-solid fa-bars text-xl text-[#0E1E41]"></i>
-                        </div>
-                        <ul tabindex="0" class="menu menu-sm dropdown-content mt-3 z-[1] p-3 shadow-xl bg-white rounded-2xl w-64 border border-slate-100 space-y-1">
-                            <li><a href="#milestones" class="font-medium py-2 hover:text-[#0E1E41]"><i class="fa-solid fa-calendar-days w-4 text-[#C0809A]"></i> Key Milestones</a></li>
-                            <li><a href="#submission-rules" class="font-medium py-2 hover:text-[#0E1E41]"><i class="fa-solid fa-scale-balanced w-4 text-[#4E6690]"></i> Submission Rules</a></li>
-                            <li><a href="#topics" class="font-medium py-2 hover:text-[#0E1E41]"><i class="fa-solid fa-layer-group w-4 text-[#C0809A]"></i> Scientific Topics (32)</a></li>
-                            <li><a href="#ai-policy" class="font-medium py-2 hover:text-[#0E1E41]"><i class="fa-solid fa-robot w-4 text-[#4E6690]"></i> AI Policy & Guidelines</a></li>
-                            <li><a href="#presentation-guidelines" class="font-medium py-2 hover:text-[#0E1E41]"><i class="fa-solid fa-person-chalkboard w-4 text-[#C0809A]"></i> Presentation & e-Poster</a></li>
-                        </ul>
-                    </div>
-                    <a href="#" class="flex items-center gap-3 group">
-                        <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-[#0E1E41] via-[#4E6690] to-[#C0809A] flex items-center justify-center text-white shadow-md group-hover:scale-105 transition-transform">
-                            <i class="fa-solid fa-microscope text-lg"></i>
-                        </div>
-                        <div>
-                            <span class="font-extrabold text-xl tracking-tight text-[#0E1E41] block leading-none">ASHNO <span class="text-[#C0809A]">2027</span></span>
-                            <span class="text-[11px] font-medium text-[#4E6690] uppercase tracking-wider">Scientific Congress Portal</span>
-                        </div>
-                    </a>
-                </div>
-                <div class="navbar-center hidden lg:flex">
-                    <ul class="menu menu-horizontal px-1 gap-1 text-sm font-medium text-slate-600">
-                        <li><a href="#milestones" class="hover:text-[#0E1E41] hover:bg-[#EEF2F8] rounded-lg">Key Milestones</a></li>
-                        <li><a href="#submission-rules" class="hover:text-[#0E1E41] hover:bg-[#EEF2F8] rounded-lg">Submission Rules</a></li>
-                        <li><a href="#topics" class="hover:text-[#0E1E41] hover:bg-[#EEF2F8] rounded-lg">Topics (32)</a></li>
-                        <li><a href="#ai-policy" class="hover:text-[#0E1E41] hover:bg-[#EEF2F8] rounded-lg">AI Policy</a></li>
-                        <li><a href="#presentation-guidelines" class="hover:text-[#0E1E41] hover:bg-[#EEF2F8] rounded-lg">Presentation Guidelines</a></li>
-                    </ul>
-                </div>
-                <div class="navbar-end gap-2">
-                    <a href="#contact" class="btn btn-sm sm:btn-md bg-[#0E1E41] hover:bg-[#4E6690] text-white border-none rounded-xl shadow-sm normal-case font-semibold transition-colors">
-                        <i class="fa-solid fa-envelope text-[#C0809A]"></i>
-                        <span class="hidden sm:inline">Contact Secretariat</span>
-                        <span class="sm:hidden">Contact</span>
-                    </a>
-                </div>
-            </div>
+    <!-- Konten Utama -->
+    <div class="relative z-10 p-6 sm:p-10 md:p-12 flex flex-col justify-between min-h-[1050px]">
+      
+      <!-- 1. HEADER: Logo ASHNO & Partner Logos -->
+      <header class="flex flex-wrap items-center justify-between gap-4 mb-8">
+        <!-- Logo ASHNO Kiri -->
+        <div class="flex items-center gap-3">
+          <div class="w-12 h-12 rounded-lg bg-gradient-to-br from-ashno-purple to-ashno-rose flex items-center justify-center text-white font-heading font-extrabold text-xl shadow">
+            X
+          </div>
+          <div class="leading-tight">
+            <div class="font-heading text-2xl font-bold tracking-wider text-ashno-purple">ASHNO</div>
+            <div class="font-heading text-xl font-medium text-ashno-purple -mt-1">2027</div>
+          </div>
         </div>
-    </header>
 
-    <!-- Hero Banner -->
-    <section class="relative overflow-hidden bg-gradient-to-br from-[#09142C] via-[#0E1E41] to-[#4E6690] text-white py-14 sm:py-20">
-        <!-- Decorative CSS Grid Pattern & Subtle Mauve Glow -->
-        <div class="absolute inset-0 hero-grid-bg pointer-events-none"></div>
-        <div class="absolute -top-24 -right-24 w-96 h-96 rounded-full bg-[#C0809A]/20 blur-3xl pointer-events-none"></div>
-
-        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="max-w-3xl">
-                <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#C0809A]/20 border border-[#C0809A]/40 text-[#F7DCE6] text-xs sm:text-sm font-semibold mb-6">
-                    <span class="w-2 h-2 rounded-full bg-[#C0809A] animate-pulse"></span>
-                    Official Call for Abstracts • Congress: August 5th – 8th, 2027
-                </div>
-                <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight leading-tight mb-5">
-                    ASHNO 2027 Abstract Submission Rules & Guidelines
-                </h1>
-                <p class="text-base sm:text-lg text-slate-200 leading-relaxed mb-8">
-                    Comprehensive official guidelines, critical deadlines, scientific topic categories, artificial intelligence compliance policies, and presentation specifications for authors submitting to the 2027 Annual Meeting.
-                </p>
-                
-                <!-- Key Quick Stats Strip -->
-                <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 sm:gap-4 pt-2">
-                    <div class="bg-[#0E1E41]/60 backdrop-blur-sm border border-white/15 rounded-2xl p-4">
-                        <div class="text-[#C0809A] text-xs font-semibold uppercase tracking-wider mb-1 flex items-center gap-1.5">
-                            <i class="fa-solid fa-door-open"></i> Opens
-                        </div>
-                        <div class="text-sm sm:text-base font-bold">Dec 2, 2026</div>
-                    </div>
-                    <div class="bg-[#0E1E41]/60 backdrop-blur-sm border border-white/15 rounded-2xl p-4">
-                        <div class="text-[#E3AFC4] text-xs font-semibold uppercase tracking-wider mb-1 flex items-center gap-1.5">
-                            <i class="fa-solid fa-hourglass-end"></i> Closes
-                        </div>
-                        <div class="text-sm sm:text-base font-bold">Mar 31, 2027</div>
-                    </div>
-                    <div class="bg-[#0E1E41]/60 backdrop-blur-sm border border-white/15 rounded-2xl p-4">
-                        <div class="text-[#B8CAE6] text-xs font-semibold uppercase tracking-wider mb-1 flex items-center gap-1.5">
-                            <i class="fa-solid fa-align-left"></i> Word Limit
-                        </div>
-                        <div class="text-sm sm:text-base font-bold">≤ 500 Words</div>
-                    </div>
-                    <div class="bg-[#0E1E41]/60 backdrop-blur-sm border border-white/15 rounded-2xl p-4">
-                        <div class="text-[#C0809A] text-xs font-semibold uppercase tracking-wider mb-1 flex items-center gap-1.5">
-                            <i class="fa-regular fa-image"></i> Image Specs
-                        </div>
-                        <div class="text-sm sm:text-base font-bold">≤ 1MB / 900×900px</div>
-                    </div>
-                </div>
-            </div>
+        <!-- Kumpulan Logo Partner Kanan -->
+        <div class="flex items-center gap-2 sm:gap-3">
+          <!-- Ganti dengan tag <img> logo asli -->
+          <div class="w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-white shadow border border-gray-200 flex items-center justify-center text-[8px] font-bold text-center text-ashno-navy p-1">Logo 1</div>
+          <div class="w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-white shadow border border-gray-200 flex items-center justify-center text-[8px] font-bold text-center text-ashno-navy p-1">SHNOS</div>
+          <div class="w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-white shadow border border-gray-200 flex items-center justify-center text-[8px] font-bold text-center text-ashno-navy p-1">ASHNO</div>
+          <div class="w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-white shadow border border-gray-200 flex items-center justify-center text-[7px] font-bold text-center text-ashno-navy p-1">PERDOKLI</div>
+          <div class="w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-white shadow border border-gray-200 flex items-center justify-center text-[8px] font-bold text-center text-ashno-navy p-1">Logo 5</div>
         </div>
-    </section>
+      </header>
 
-    <!-- Main Content Container -->
-    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-16">
+      <!-- 2. HERO TITLE -->
+      <section class="max-w-xl mb-6">
+        <h1 class="font-heading font-extrabold text-ashno-navy leading-[0.95] tracking-tight">
+          <span class="block text-5xl sm:text-6xl">CALL FOR</span>
+          <span class="block text-6xl sm:text-7xl mt-1">FACULTY</span>
+        </h1>
+        <h2 class="font-heading font-bold text-3xl sm:text-4xl text-ashno-rose mt-2 mb-5">
+          Expression of Interest
+        </h2>
 
-        <!-- SECTION 1: KEY MILESTONES & TIMELINE -->
-        <section id="milestones" class="scroll-mt-24">
-            <div class="flex flex-col sm:flex-row sm:items-end justify-between mb-8 gap-4">
-                <div>
-                    <div class="flex items-center gap-2 text-[#4E6690] font-bold text-sm uppercase tracking-wider mb-1">
-                        <i class="fa-solid fa-calendar-check text-[#C0809A]"></i>
-                        Important Dates & Schedule
-                    </div>
-                    <h2 class="text-2xl sm:text-3xl font-extrabold text-[#0E1E41]">Submission Milestones</h2>
-                </div>
+        <p class="text-base sm:text-lg font-bold text-ashno-purple leading-snug mb-5">
+          The 10<sup>th</sup> Conference of the Asian Society of Head &amp; Neck Oncology (ASHNO) 
+          <span class="italic font-semibold">in conjunction with</span><br>
+          The 1<sup>st</sup> Surabaya Head &amp; Neck Oncology Summit (SHNOS)
+        </p>
+
+        <!-- Badge Tanggal & Lokasi (daisyUI Card/Flex) -->
+        <div class="bg-ashno-purple text-white rounded-xl p-4 inline-flex flex-col sm:flex-row sm:items-center gap-4 sm:gap-6 shadow-md">
+          <div class="flex items-center gap-3">
+            <i class="fa-solid fa-calendar-days text-xl opacity-90"></i>
+            <div class="text-sm sm:text-base font-semibold leading-tight">
+              5-8 AUGUST<br>2027
             </div>
-
-            <!-- Responsive Milestone Cards Grid -->
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
-                <!-- Milestone 1 -->
-                <div class="card bg-white border border-slate-200/90 shadow-sm hover:shadow-md transition-all rounded-2xl p-5 relative overflow-hidden">
-                    <div class="absolute top-0 left-0 w-1.5 h-full bg-[#4E6690]"></div>
-                    <div class="flex items-center justify-between mb-3">
-                        <span class="badge bg-[#EEF2F8] text-[#0E1E41] border-[#4E6690]/25 font-bold text-xs">Phase 01</span>
-                        <i class="fa-solid fa-door-open text-lg text-[#4E6690]"></i>
-                    </div>
-                    <h3 class="font-bold text-[#0E1E41] text-base mb-2">Abstract submission opens</h3>
-                    <p class="text-sm font-extrabold text-[#4E6690] mt-auto">December, 2nd 2026</p>
-                </div>
-
-                <!-- Milestone 2 -->
-                <div class="card bg-white border border-[#C0809A]/50 shadow-sm hover:shadow-md transition-all rounded-2xl p-5 relative overflow-hidden">
-                    <div class="absolute top-0 left-0 w-1.5 h-full bg-[#C0809A]"></div>
-                    <div class="flex items-center justify-between mb-3">
-                        <span class="badge bg-[#FAF2F5] text-[#8A4A64] border-[#C0809A]/40 font-bold text-xs">Deadline</span>
-                        <i class="fa-solid fa-lock text-lg text-[#C0809A]"></i>
-                    </div>
-                    <h3 class="font-bold text-[#0E1E41] text-base mb-2">Abstract submission closes</h3>
-                    <p class="text-sm font-extrabold text-[#A6647F] mt-auto">March, 31th 2027</p>
-                </div>
-
-                <!-- Milestone 3 -->
-                <div class="card bg-white border border-slate-200/90 shadow-sm hover:shadow-md transition-all rounded-2xl p-5 relative overflow-hidden">
-                    <div class="absolute top-0 left-0 w-1.5 h-full bg-[#0E1E41]"></div>
-                    <div class="flex items-center justify-between mb-3">
-                        <span class="badge bg-[#EEF2F8] text-[#0E1E41] border-[#0E1E41]/20 font-bold text-xs">Notification</span>
-                        <i class="fa-solid fa-envelope-circle-check text-lg text-[#0E1E41]"></i>
-                    </div>
-                    <h3 class="font-bold text-[#0E1E41] text-base mb-2">Acceptance letters sent</h3>
-                    <p class="text-sm font-extrabold text-[#0E1E41] mt-auto">May, 7th 2027</p>
-                </div>
-
-                <!-- Milestone 4 -->
-                <div class="card bg-white border border-slate-200/90 shadow-sm hover:shadow-md transition-all rounded-2xl p-5 relative overflow-hidden">
-                    <div class="absolute top-0 left-0 w-1.5 h-full bg-[#4E6690]"></div>
-                    <div class="flex items-center justify-between mb-3">
-                        <span class="badge bg-[#EEF2F8] text-[#4E6690] border-[#4E6690]/25 font-bold text-xs">Registration</span>
-                        <i class="fa-solid fa-credit-card text-lg text-[#4E6690]"></i>
-                    </div>
-                    <h3 class="font-bold text-[#0E1E41] text-base mb-2">Presenting author registration and full payment</h3>
-                    <p class="text-xs font-bold text-[#4E6690] leading-snug mt-auto">Within 10 working days of the acceptance letter, and no later than before May, 31th 2027</p>
-                </div>
-
-                <!-- Milestone 5 -->
-                <div class="card bg-white border border-slate-200/90 shadow-sm hover:shadow-md transition-all rounded-2xl p-5 relative overflow-hidden">
-                    <div class="absolute top-0 left-0 w-1.5 h-full bg-[#C0809A]"></div>
-                    <div class="flex items-center justify-between mb-3">
-                        <span class="badge bg-[#FAF2F5] text-[#8A4A64] border-[#C0809A]/35 font-bold text-xs">Final Changes</span>
-                        <i class="fa-solid fa-user-pen text-lg text-[#C0809A]"></i>
-                    </div>
-                    <h3 class="font-bold text-[#0E1E41] text-base mb-2">Last day to change presenting author or withdraw</h3>
-                    <p class="text-sm font-extrabold text-[#A6647F] mt-auto">June, 30th 2027</p>
-                </div>
-
-                <!-- Milestone 6 -->
-                <div class="card bg-white border border-slate-200/90 shadow-sm hover:shadow-md transition-all rounded-2xl p-5 relative overflow-hidden">
-                    <div class="absolute top-0 left-0 w-1.5 h-full bg-[#4E6690]"></div>
-                    <div class="flex items-center justify-between mb-3">
-                        <span class="badge bg-[#EEF2F8] text-[#0E1E41] border-[#4E6690]/25 font-bold text-xs">Media Upload</span>
-                        <i class="fa-solid fa-cloud-arrow-up text-lg text-[#4E6690]"></i>
-                    </div>
-                    <h3 class="font-bold text-[#0E1E41] text-base mb-2">Presentation or ePoster upload</h3>
-                    <p class="text-sm font-extrabold text-[#4E6690] mt-auto">July, 26th 2027</p>
-                </div>
-
-                <!-- Milestone 7 (Highlighted Congress Dates) -->
-                <div class="card bg-gradient-to-br from-[#0E1E41] via-[#172E5E] to-[#4E6690] text-white shadow-md rounded-2xl p-5 md:col-span-2 relative overflow-hidden border border-[#C0809A]/30">
-                    <div class="flex items-center justify-between mb-3">
-                        <span class="badge bg-[#C0809A] text-white border-none font-extrabold text-xs">Congress dates</span>
-                        <i class="fa-solid fa-award text-2xl text-[#C0809A]"></i>
-                    </div>
-                    <p class="text-xl sm:text-2xl font-extrabold text-[#F2C6D7]">August, 5th - 8th 2027</p>
-                    <button class="btn hover:bg-[#C0809A] text-white rounded-lg mt-4 btn-sm btn-outline"><i class="fa-solid fa-upload mr-2"></i> Submit your Abstract</button>
-                </div>
+          </div>
+          <div class="hidden sm:block w-px h-8 bg-white/30"></div>
+          <div class="flex items-center gap-3">
+            <i class="fa-solid fa-location-dot text-xl opacity-90"></i>
+            <div class="text-sm sm:text-base font-semibold leading-tight">
+              THE WESTIN SURABAYA,<br>INDONESIA
             </div>
-        </section>
-
-        <!-- SECTION 2: SUBMISSION RULES ASHNO 2027 -->
-        <section id="submission-rules" class="scroll-mt-24">
-            <div class="mb-8">
-                <div class="flex items-center gap-2 text-[#4E6690] font-bold text-sm uppercase tracking-wider mb-1">
-                    <i class="fa-solid fa-file-signature text-[#C0809A]"></i>
-                    Compliance & Formatting
-                </div>
-                <h2 class="text-2xl sm:text-3xl font-extrabold text-[#0E1E41]">Submission Rules ASHNO 2027</h2>
-            </div>
-
-            <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
-                <!-- Left Column: Technical & Formatting Specs -->
-                <div class="space-y-4">
-                    <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm">
-                        <h3 class="font-bold text-[#0E1E41] text-lg mb-4 flex items-center gap-2.5">
-                            <i class="fa-solid fa-sliders text-[#C0809A]"></i>
-                            Technical Specifications
-                        </h3>
-                        <ul class="space-y-4">
-                            <li class="flex items-start gap-3 p-3 rounded-xl bg-[#F5F7FA] border border-slate-200/70">
-                                <div class="w-9 h-9 rounded-lg bg-[#0E1E41] text-white flex items-center justify-center shrink-0">
-                                    <i class="fa-solid fa-file-lines"></i>
-                                </div>
-                                <div>
-                                    <div class="text-xs font-bold uppercase text-[#4E6690]">Word Limit</div>
-                                    <div class="text-sm font-bold text-[#0E1E41]">500 words or less</div>
-                                    <p class="text-xs text-slate-600 mt-0.5">Abstract submissions are limited to 500 words or less.</p>
-                                </div>
-                            </li>
-                            <li class="flex items-start gap-3 p-3 rounded-xl bg-[#F5F7FA] border border-slate-200/70">
-                                <div class="w-9 h-9 rounded-lg bg-[#4E6690] text-white flex items-center justify-center shrink-0">
-                                    <i class="fa-solid fa-image"></i>
-                                </div>
-                                <div>
-                                    <div class="text-xs font-bold uppercase text-[#4E6690]">Image Allowance</div>
-                                    <div class="text-sm font-bold text-[#0E1E41]">Max 1MB • Max 900×900 px</div>
-                                    <p class="text-xs text-slate-600 mt-0.5">Images are allowed with abstract submissions. Images must be no larger than 1MB in file size, and no larger than 900x900 pixels.</p>
-                                </div>
-                            </li>
-                            <li class="flex items-start gap-3 p-3 rounded-xl bg-[#F5F7FA] border border-slate-200/70">
-                                <div class="w-9 h-9 rounded-lg bg-[#C0809A] text-white flex items-center justify-center shrink-0">
-                                    <i class="fa-solid fa-eye-slash"></i>
-                                </div>
-                                <div>
-                                    <div class="text-xs font-bold uppercase text-[#4E6690]">Blind Review Requirement</div>
-                                    <div class="text-sm font-bold text-[#0E1E41]">No Author / Institution Identifiers</div>
-                                    <p class="text-xs text-slate-600 mt-0.5">No reference to the authors or the institution should appear within the body of the abstract or in the abstract title.</p>
-                                </div>
-                            </li>
-                            <li class="flex items-start gap-3 p-3 rounded-xl bg-[#F5F7FA] border border-slate-200/70">
-                                <div class="w-9 h-9 rounded-lg bg-[#0E1E41] text-[#C0809A] flex items-center justify-center shrink-0">
-                                    <i class="fa-solid fa-flask-vial"></i>
-                                </div>
-                                <div>
-                                    <div class="text-xs font-bold uppercase text-[#4E6690]">Eligible Study Types</div>
-                                    <div class="text-sm font-bold text-[#0E1E41]">Trials in Progress & Case Reports</div>
-                                    <p class="text-xs text-slate-600 mt-0.5">Trials in Progress and Case Reports may be submitted.</p>
-                                </div>
-                            </li>
-                        </ul>
-                    </div>
-                </div>
-
-                <!-- Right 2 Columns: Detailed Rules & Critical Embargo Warning -->
-                <div class="lg:col-span-2 space-y-5">
-                    <!-- Selection & Program Publication Card -->
-                    <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm">
-                        <div class="flex items-start gap-3.5">
-                            <div class="w-10 h-10 rounded-xl bg-[#0E1E41] text-white flex items-center justify-center shrink-0 mt-0.5">
-                                <i class="fa-solid fa-person-chalkboard text-[#C0809A]"></i>
-                            </div>
-                            <div>
-                                <h3 class="font-bold text-[#0E1E41] text-lg mb-2">Selection, Format & Final Program</h3>
-                                <p class="text-sm text-slate-700 leading-relaxed">
-                                    The program committee will be responsible for selecting oral and poster presentations. Oral presentations will be presented throughout the main scientific session and a short video may be incorporated into an oral podium presentation. Accepted abstracts will be published in the Final Program.
-                                </p>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Encore Abstracts Card -->
-                    <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm">
-                        <div class="flex items-start gap-3.5">
-                            <div class="w-10 h-10 rounded-xl bg-[#4E6690] text-white flex items-center justify-center shrink-0 mt-0.5">
-                                <i class="fa-solid fa-shield-halved"></i>
-                            </div>
-                            <div>
-                                <h3 class="font-bold text-[#0E1E41] text-lg mb-2">No Previously Presented Submissions (Encore Abstracts)</h3>
-                                <p class="text-sm text-slate-700 leading-relaxed">
-                                    The abstract submitted must present original work that has not and will not be presented prior to the ASHNO 2027. Presentations at investigators' own institution, or at local meetings are exempt from this rule.
-                                </p>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Critical Embargo & Penalty Alert Card -->
-                    <div class="bg-[#FAF2F5] rounded-2xl border-2 border-[#C0809A] p-6 shadow-sm">
-                        <div class="flex items-start gap-3.5">
-                            <div class="w-10 h-10 rounded-xl bg-[#0E1E41] text-[#C0809A] flex items-center justify-center shrink-0 mt-0.5">
-                                <i class="fa-solid fa-triangle-exclamation"></i>
-                            </div>
-                            <div>
-                                <div class="flex flex-wrap items-center gap-2 mb-2">
-                                    <h3 class="font-extrabold text-[#0E1E41] text-lg">No Previously Published Submissions / No Submissions Under Consideration For Publication</h3>
-                                    <span class="badge bg-[#C0809A] text-white border-none font-bold text-xs gap-1">
-                                        <i class="fa-solid fa-gavel text-[10px]"></i> Strict Penalty
-                                    </span>
-                                </div>
-                                <p class="text-sm text-slate-800 leading-relaxed mb-3">
-                                    The abstract submitted must present original work that has not and will not be published or presented prior to the ASHNO 2027, and is not currently under review for publication. Manuscripts may not be submitted to any journals for consideration until after ASHNO abstract acceptance notification.
-                                </p>
-                                <div class="p-3.5 rounded-xl bg-white border border-[#C0809A]/60 text-xs sm:text-sm font-semibold text-[#0E1E41]">
-                                    If the manuscript has been submitted to any journal prior to ASHNO abstract acceptance notifications, the Abstract Submitter, Presenter and Senior Author will forfeit the privilege to submit, present, or be listed as an author on abstracts for the <span class="underline font-extrabold text-[#A6647F]">2028 and 2029 ASHNO Annual Meetings</span>.
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Editing & Post-Acceptance Data Policy Card -->
-                    <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm">
-                        <div class="flex items-start gap-3.5">
-                            <div class="w-10 h-10 rounded-xl bg-[#C0809A] text-white flex items-center justify-center shrink-0 mt-0.5">
-                                <i class="fa-solid fa-pen-to-square"></i>
-                            </div>
-                            <div>
-                                <h3 class="font-bold text-[#0E1E41] text-lg mb-2">Editing & Post-Submission Updates</h3>
-                                <p class="text-sm text-slate-700 leading-relaxed">
-                                    Abstracts can be edited until the submission site closes. After the submission site closes and the abstracts go into review, the content of the abstracts may not be edited in any way. Please make sure to proof read and double check your abstracts before submission. In addition, ASHNO cannot update the content/text of your abstract to include new/updated data after acceptance notifications, although you will be allowed to include these updated findings in your actual presentation.
-                                </p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- SECTION 3: SCIENTIFIC TOPICS (ALL 32 TOPICS WITH INTERACTIVE FILTER) -->
-        <section id="topics" class="scroll-mt-24">
-            <div class="bg-white rounded-3xl border border-slate-200 p-6 sm:p-8 shadow-sm">
-              <p class="text-sm text-slate-600 mt-1">Authors are asked to choose the topic that best matches the content of their abstract.</p>
-                <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
-                  <div class="flex items-center gap-2 p-2.5 rounded-lg bg-[#f5f7fa] border border-base-300/70 text-xs md:text-sm font-medium"><span class="w-1.5 h-1.5 rounded-full bg-[#C0809A] shrink-0"></span>Artificial Intelligence</div>
-                  <div class="flex items-center gap-2 p-2.5 rounded-lg bg-[#f5f7fa] border border-base-300/70 text-xs md:text-sm font-medium"><span class="w-1.5 h-1.5 rounded-full bg-[#C0809A] shrink-0"></span>Behavioral Health</div>
-                  <div class="flex items-center gap-2 p-2.5 rounded-lg bg-[#f5f7fa] border border-base-300/70 text-xs md:text-sm font-medium"><span class="w-1.5 h-1.5 rounded-full bg-[#C0809A] shrink-0"></span>Cancer Biology</div>
-                  <div class="flex items-center gap-2 p-2.5 rounded-lg bg-[#f5f7fa] border border-base-300/70 text-xs md:text-sm font-medium"><span class="w-1.5 h-1.5 rounded-full bg-[#C0809A] shrink-0"></span>Cancer Engineering / Technology</div>
-                  <div class="flex items-center gap-2 p-2.5 rounded-lg bg-[#f5f7fa] border border-base-300/70 text-xs md:text-sm font-medium"><span class="w-1.5 h-1.5 rounded-full bg-[#C0809A] shrink-0"></span>Care Delivery Innovation</div>
-                  <div class="flex items-center gap-2 p-2.5 rounded-lg bg-[#f5f7fa] border border-base-300/70 text-xs md:text-sm font-medium"><span class="w-1.5 h-1.5 rounded-full bg-[#C0809A] shrink-0"></span>Education / Care Delivery</div>
-                  <div class="flex items-center gap-2 p-2.5 rounded-lg bg-[#f5f7fa] border border-base-300/70 text-xs md:text-sm font-medium"><span class="w-1.5 h-1.5 rounded-full bg-[#C0809A] shrink-0"></span>Endocrine Surgery</div>
-                  <div class="flex items-center gap-2 p-2.5 rounded-lg bg-[#f5f7fa] border border-base-300/70 text-xs md:text-sm font-medium"><span class="w-1.5 h-1.5 rounded-full bg-[#C0809A] shrink-0"></span>Functional Outcomes / Quality</div>
-                  <div class="flex items-center gap-2 p-2.5 rounded-lg bg-[#f5f7fa] border border-base-300/70 text-xs md:text-sm font-medium"><span class="w-1.5 h-1.5 rounded-full bg-[#C0809A] shrink-0"></span>Hypopharynx / Larynx</div>
-                  <div class="flex items-center gap-2 p-2.5 rounded-lg bg-[#f5f7fa] border border-base-300/70 text-xs md:text-sm font-medium"><span class="w-1.5 h-1.5 rounded-full bg-[#C0809A] shrink-0"></span>Imaging and Screening</div>
-                  <div class="flex items-center gap-2 p-2.5 rounded-lg bg-[#f5f7fa] border border-base-300/70 text-xs md:text-sm font-medium"><span class="w-1.5 h-1.5 rounded-full bg-[#C0809A] shrink-0"></span>Immunotherapy / Systemic Therapy</div>
-                  <div class="flex items-center gap-2 p-2.5 rounded-lg bg-[#f5f7fa] border border-base-300/70 text-xs md:text-sm font-medium"><span class="w-1.5 h-1.5 rounded-full bg-[#C0809A] shrink-0"></span>Nasopharynx / Paranasal Sinus / Skull Base</div>
-                  <div class="flex items-center gap-2 p-2.5 rounded-lg bg-[#f5f7fa] border border-base-300/70 text-xs md:text-sm font-medium"><span class="w-1.5 h-1.5 rounded-full bg-[#C0809A] shrink-0"></span>Oral Cavity</div>
-                  <div class="flex items-center gap-2 p-2.5 rounded-lg bg-[#f5f7fa] border border-base-300/70 text-xs md:text-sm font-medium"><span class="w-1.5 h-1.5 rounded-full bg-[#C0809A] shrink-0"></span>Oropharynx / HPV Related Disease</div>
-                  <div class="flex items-center gap-2 p-2.5 rounded-lg bg-[#f5f7fa] border border-base-300/70 text-xs md:text-sm font-medium"><span class="w-1.5 h-1.5 rounded-full bg-[#C0809A] shrink-0"></span>Precision Medicine</div>
-                  <div class="flex items-center gap-2 p-2.5 rounded-lg bg-[#f5f7fa] border border-base-300/70 text-xs md:text-sm font-medium"><span class="w-1.5 h-1.5 rounded-full bg-[#C0809A] shrink-0"></span>Radiation / Adjuvant Treatment</div>
-                  <div class="flex items-center gap-2 p-2.5 rounded-lg bg-[#f5f7fa] border border-base-300/70 text-xs md:text-sm font-medium"><span class="w-1.5 h-1.5 rounded-full bg-[#C0809A] shrink-0"></span>Reconstruction / Microvascular Surgery</div>
-                  <div class="flex items-center gap-2 p-2.5 rounded-lg bg-[#f5f7fa] border border-base-300/70 text-xs md:text-sm font-medium"><span class="w-1.5 h-1.5 rounded-full bg-[#C0809A] shrink-0"></span>Salivary Gland</div>
-                  <div class="flex items-center gap-2 p-2.5 rounded-lg bg-[#f5f7fa] border border-base-300/70 text-xs md:text-sm font-medium"><span class="w-1.5 h-1.5 rounded-full bg-[#C0809A] shrink-0"></span>Skin Cancer</div>
-                  <div class="flex items-center gap-2 p-2.5 rounded-lg bg-[#f5f7fa] border border-base-300/70 text-xs md:text-sm font-medium"><span class="w-1.5 h-1.5 rounded-full bg-[#C0809A] shrink-0"></span>Survivorship</div>
-                  <div class="flex items-center gap-2 p-2.5 rounded-lg bg-[#f5f7fa] border border-base-300/70 text-xs md:text-sm font-medium"><span class="w-1.5 h-1.5 rounded-full bg-[#C0809A] shrink-0"></span>Translational Research/Science</div>
-                  <div class="flex items-center gap-2 p-2.5 rounded-lg bg-[#f5f7fa] border border-base-300/70 text-xs md:text-sm font-medium"><span class="w-1.5 h-1.5 rounded-full bg-[#C0809A] shrink-0"></span>Artificial Intelligence in Head and Neck Oncology</div>
-                  <div class="flex items-center gap-2 p-2.5 rounded-lg bg-[#f5f7fa] border border-base-300/70 text-xs md:text-sm font-medium"><span class="w-1.5 h-1.5 rounded-full bg-[#C0809A] shrink-0"></span>Molecular Biology &amp; Tumor-immune Interplay</div>
-                  <div class="flex items-center gap-2 p-2.5 rounded-lg bg-[#f5f7fa] border border-base-300/70 text-xs md:text-sm font-medium"><span class="w-1.5 h-1.5 rounded-full bg-[#C0809A] shrink-0"></span>Biomarkers, Novel Technologies &amp; Liquid Biopsy</div>
-                  <div class="flex items-center gap-2 p-2.5 rounded-lg bg-[#f5f7fa] border border-base-300/70 text-xs md:text-sm font-medium"><span class="w-1.5 h-1.5 rounded-full bg-[#C0809A] shrink-0"></span>Immunotherapy &amp; Clinical Trials</div>
-                  <div class="flex items-center gap-2 p-2.5 rounded-lg bg-[#f5f7fa] border border-base-300/70 text-xs md:text-sm font-medium"><span class="w-1.5 h-1.5 rounded-full bg-[#C0809A] shrink-0"></span>Radiotherapy &amp; Radiomics</div>
-                  <div class="flex items-center gap-2 p-2.5 rounded-lg bg-[#f5f7fa] border border-base-300/70 text-xs md:text-sm font-medium"><span class="w-1.5 h-1.5 rounded-full bg-[#C0809A] shrink-0"></span>HPV-associated Head and Neck Cancer</div>
-                  <div class="flex items-center gap-2 p-2.5 rounded-lg bg-[#f5f7fa] border border-base-300/70 text-xs md:text-sm font-medium"><span class="w-1.5 h-1.5 rounded-full bg-[#C0809A] shrink-0"></span>Surgical Innovations</div>
-                  <div class="flex items-center gap-2 p-2.5 rounded-lg bg-[#f5f7fa] border border-base-300/70 text-xs md:text-sm font-medium"><span class="w-1.5 h-1.5 rounded-full bg-[#C0809A] shrink-0"></span>Big Data Analysis and Multi-Omics Studies</div>
-                  <div class="flex items-center gap-2 p-2.5 rounded-lg bg-[#f5f7fa] border border-base-300/70 text-xs md:text-sm font-medium"><span class="w-1.5 h-1.5 rounded-full bg-[#C0809A] shrink-0"></span>Premalignant Disease and Carcinogenesis</div>
-                  <div class="flex items-center gap-2 p-2.5 rounded-lg bg-[#f5f7fa] border border-base-300/70 text-xs md:text-sm font-medium"><span class="w-1.5 h-1.5 rounded-full bg-[#C0809A] shrink-0"></span>Robotic</div>
-                  <div class="flex items-center gap-2 p-2.5 rounded-lg bg-[#f5f7fa] border border-base-300/70 text-xs md:text-sm font-medium"><span class="w-1.5 h-1.5 rounded-full bg-[#C0809A] shrink-0"></span>Endoscopic surgery</div>
-              </div>
-            </div>
-        </section>
-
-        <!-- SECTION 4: ASHNO AI POLICY AND GUIDELINES -->
-        <section id="ai-policy" class="scroll-mt-24">
-            <div class="mb-8">
-                <div class="flex items-center gap-2 text-[#4E6690] font-bold text-sm uppercase tracking-wider mb-1">
-                    <i class="fa-solid fa-robot text-[#C0809A]"></i>
-                    Responsible Innovation & Ethics
-                </div>
-                <h2 class="text-2xl sm:text-3xl font-extrabold text-[#0E1E41]">ASHNO AI Policy and Guidelines</h2>
-                <p class="text-sm text-slate-600 mt-1">Mandatory standards governing the use of Artificial Intelligence tools in scientific writing and abstract preparation.</p>
-            </div>
-
-            <!-- Interactive DaisyUI Tabs for AI Policy Pillars -->
-            <div class="bg-white rounded-3xl border border-slate-200 shadow-sm overflow-hidden">
-                <!-- Tab Content Panels -->
-                <div class="p-6 sm:p-8 flex flex-col gap-6">
-                    <!-- Panel 1: Integrity -->
-                    <div id="ai-panel-integrity" class="ai-tab-panel space-y-4">
-                        <div class="flex items-center gap-3 pb-3 border-b border-slate-100">
-                            <div class="w-10 h-10 rounded-xl bg-[#0E1E41] text-[#C0809A] flex items-center justify-center">
-                                <i class="fa-solid fa-shield-halved text-lg"></i>
-                            </div>
-                            <div>
-                                <h3 class="text-xl font-extrabold text-[#0E1E41]">Integrity</h3>
-                                <p class="text-xs text-[#4E6690]">Human accountability, authorship, and plagiarism prevention</p>
-                            </div>
-                        </div>
-                        <ul class="space-y-3 text-sm text-slate-700 leading-relaxed">
-                            <li class="flex items-start gap-3 p-3.5 rounded-xl bg-[#F5F7FA]">
-                                <i class="fa-solid fa-circle-check text-[#4E6690] text-base shrink-0 mt-0.5"></i>
-                                <span>Ensuring data and research integrity should be a central consideration when using AI-based tools for scientific writing intended for publication.</span>
-                            </li>
-                            <li class="flex items-start gap-3 p-3.5 rounded-xl bg-[#F5F7FA]">
-                                <i class="fa-solid fa-circle-check text-[#4E6690] text-base shrink-0 mt-0.5"></i>
-                                <span>Authors of a manuscript are responsible for the accuracy, integrity, and originality of the work, and as such, <strong class="text-[#0E1E41]">chatbots or other AI-assisted technologies should not be listed as authors.</strong></span>
-                            </li>
-                            <li class="flex items-start gap-3 p-3.5 rounded-xl bg-[#F5F7FA]">
-                                <i class="fa-solid fa-circle-check text-[#4E6690] text-base shrink-0 mt-0.5"></i>
-                                <span>Authors should carefully review and edit all materials produced through the use of AI, to prevent the submission of incorrect, incomplete, or biased content.</span>
-                            </li>
-                            <li class="flex items-start gap-3 p-3.5 rounded-xl bg-[#F5F7FA]">
-                                <i class="fa-solid fa-circle-check text-[#4E6690] text-base shrink-0 mt-0.5"></i>
-                                <span>Authors should be able to assert that there is no plagiarism of text or images in materials produced by AI. Authors must ensure that all quoted material is properly attributed, including full citations.</span>
-                            </li>
-                        </ul>
-                    </div>
-
-                    <!-- Panel 2: Transparency -->
-                    <div id="ai-panel-transparency" class="ai-tab-panel space-y-5">
-                        <div class="flex items-center gap-3 pb-3 border-b border-slate-100">
-                            <div class="w-10 h-10 rounded-xl bg-[#4E6690] text-white flex items-center justify-center">
-                                <i class="fa-solid fa-eye text-lg"></i>
-                            </div>
-                            <div>
-                                <h3 class="text-xl font-extrabold text-[#0E1E41]">Transparency</h3>
-                                <p class="text-xs text-[#4E6690]">Mandatory disclosure requirements at the time of submission</p>
-                            </div>
-                        </div>
-
-                        <div class="p-4 rounded-xl bg-[#EEF2F8] border border-[#4E6690]/25 text-sm text-[#0E1E41]">
-                            <p class="font-bold mb-1">Use of AI in abstract submission should be disclosed and detailed in its method of use</p>
-                            <p class="text-slate-700">Authors must disclose at the time of submission as to whether AI-assisted technologies (such as large language models, or generative image models) were used to produce the submitted work. If so, the submitted work should include a description of the technologies used and what was produced.</p>
-                        </div>
-
-                        <div>
-                            <h4 class="text-sm font-bold text-[#0E1E41] mb-3">Examples of what to include in the brief description:</h4>
-                            <div class="grid grid-cols-1 md:grid-cols-2 gap-3 text-sm">
-                                <div class="flex items-center gap-2.5 p-3 rounded-xl bg-[#F5F7FA] border border-slate-200/70">
-                                    <i class="fa-solid fa-microchip text-[#C0809A] shrink-0"></i>
-                                    <span>Name of the AI tool or software platform (e.g., ChatGPT, Claude, Gemini)</span>
-                                </div>
-                                <div class="flex items-center gap-2.5 p-3 rounded-xl bg-[#F5F7FA] border border-slate-200/70">
-                                    <i class="fa-solid fa-code-branch text-[#4E6690] shrink-0"></i>
-                                    <span>Version/extension numbers (if available)</span>
-                                </div>
-                                <div class="flex items-center gap-2.5 p-3 rounded-xl bg-[#F5F7FA] border border-slate-200/70">
-                                    <i class="fa-solid fa-building text-[#C0809A] shrink-0"></i>
-                                    <span>Developer/manufacturer (e.g., OpenAI, Google, Anthropic)</span>
-                                </div>
-                                <div class="flex items-center gap-2.5 p-3 rounded-xl bg-[#F5F7FA] border border-slate-200/70">
-                                    <i class="fa-regular fa-calendar text-[#4E6690] shrink-0"></i>
-                                    <span>Date(s) of use</span>
-                                </div>
-                                <div class="flex items-center gap-2.5 p-3 rounded-xl bg-[#F5F7FA] border border-slate-200/70">
-                                    <i class="fa-solid fa-list-check text-[#C0809A] shrink-0"></i>
-                                    <span>Scope of use (e.g., drafting, statistical analysis, image editing)</span>
-                                </div>
-                                <div class="flex items-center gap-2.5 p-3 rounded-xl bg-[#F5F7FA] border border-slate-200/70">
-                                    <i class="fa-solid fa-user-check text-[#4E6690] shrink-0"></i>
-                                    <span>Confirmation that the author(s) take responsibility for the integrity of the content generated</span>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="alert bg-[#FAF2F5] border border-[#C0809A]/40 rounded-xl text-xs sm:text-sm text-[#0E1E41]">
-                            <i class="fa-solid fa-circle-info text-[#C0809A] text-lg shrink-0"></i>
-                            <span><strong>Note:</strong> This guidance does not apply to basic tools for checking grammar, spelling, references, and similar.</span>
-                        </div>
-                    </div>
-
-                    <!-- Panel 3: Reproducibility -->
-                    <div id="ai-panel-reproducibility" class="ai-tab-panel  space-y-4">
-                        <div class="flex items-center gap-3 pb-3 border-b border-slate-100">
-                            <div class="w-10 h-10 rounded-xl bg-[#4E6690] text-white flex items-center justify-center">
-                                <i class="fa-solid fa-arrows-rotate text-lg"></i>
-                            </div>
-                            <div>
-                                <h3 class="text-xl font-extrabold text-[#0E1E41]">Reproducibility</h3>
-                                <p class="text-xs text-[#4E6690]">Workflow documentation and configuration version control</p>
-                            </div>
-                        </div>
-                        <div class="p-4 rounded-xl bg-[#EEF2F8] border border-[#4E6690]/25 font-bold text-sm text-[#0E1E41]">
-                            AI output in research or abstract submission should be reproducible
-                        </div>
-                        <ul class="space-y-3 text-sm text-slate-700 leading-relaxed">
-                            <li class="flex items-start gap-3 p-3.5 rounded-xl bg-[#F5F7FA]">
-                                <i class="fa-solid fa-terminal text-[#4E6690] text-base shrink-0 mt-0.5"></i>
-                                <span>AI-assisted abstracts should provide the AI workflows including prompts, code, datasets, and model parameters, when possible.</span>
-                            </li>
-                            <li class="flex items-start gap-3 p-3.5 rounded-xl bg-[#F5F7FA]">
-                                <i class="fa-solid fa-code-commit text-[#C0809A] text-base shrink-0 mt-0.5"></i>
-                                <span>Authors should use version control and maintain detailed records of AI configurations used for submissions.</span>
-                            </li>
-                        </ul>
-                    </div>
-
-                    <!-- Panel 4: Prohibited Practices -->
-                    <div id="ai-panel-prohibited" class="ai-tab-panel  space-y-4">
-                        <div class="flex items-center gap-3 pb-3 border-b border-[#C0809A]/30">
-                            <div class="w-10 h-10 rounded-xl bg-[#C0809A] text-white flex items-center justify-center">
-                                <i class="fa-solid fa-ban text-lg"></i>
-                            </div>
-                            <div>
-                                <h3 class="text-xl font-extrabold text-[#0E1E41]">Prohibited Practices</h3>
-                                <p class="text-xs text-[#8A4A64]">The following uses of AI are prohibited in abstract submission</p>
-                            </div>
-                        </div>
-                        <div class="grid grid-cols-1 md:grid-cols-2 gap-3 text-sm">
-                            <div class="flex items-start gap-3 p-4 rounded-xl bg-[#FAF2F5] border border-[#C0809A]/50 text-[#0E1E41]">
-                                <i class="fa-solid fa-circle-xmark text-[#C0809A] text-base shrink-0 mt-0.5"></i>
-                                <span class="font-medium">De novo generation of abstract material using generative AI platforms.</span>
-                            </div>
-                            <div class="flex items-start gap-3 p-4 rounded-xl bg-[#FAF2F5] border border-[#C0809A]/50 text-[#0E1E41]">
-                                <i class="fa-solid fa-circle-xmark text-[#C0809A] text-base shrink-0 mt-0.5"></i>
-                                <span class="font-medium">AI-generated hypotheses or conclusions without human oversight.</span>
-                            </div>
-                            <div class="flex items-start gap-3 p-4 rounded-xl bg-[#FAF2F5] border border-[#C0809A]/50 text-[#0E1E41]">
-                                <i class="fa-solid fa-circle-xmark text-[#C0809A] text-base shrink-0 mt-0.5"></i>
-                                <span class="font-medium">The use of AI to manipulate or falsify data.</span>
-                            </div>
-                            <div class="flex items-start gap-3 p-4 rounded-xl bg-[#FAF2F5] border border-[#C0809A]/50 text-[#0E1E41]">
-                                <i class="fa-solid fa-circle-xmark text-[#C0809A] text-base shrink-0 mt-0.5"></i>
-                                <span class="font-medium">The use of AI generated code for data analysis without secondary validation.</span>
-                            </div>
-                            <div class="flex items-start gap-3 p-4 rounded-xl bg-[#FAF2F5] border border-[#C0809A]/50 text-[#0E1E41] md:col-span-2">
-                                <i class="fa-solid fa-circle-xmark text-[#C0809A] text-base shrink-0 mt-0.5"></i>
-                                <span class="font-medium">Citation of AI-generated material as a primary source is not acceptable.</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- SECTION 5: ADDITIONAL REQUIREMENTS FOR ABSTRACT SUBMISSION & PRESENTATION GUIDELINES -->
-        <section id="presentation-guidelines" class="scroll-mt-24">
-            <div class="mb-8">
-                <h2 class="text-lg sm:text-xl font-extrabold text-[#0E1E41]">Additional Requirements for Abstract Submission & Presentation Guidelines</h2>
-                <p class="text-sm text-slate-600 mt-1">
-                    To ensure consistency and facilitate the preparation of accepted abstracts for presentation, the Scientific Committee is requested to provide the following additional guidelines:
-                </p>
-            </div>
-
-            <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
-                <!-- Card 1: Verbal/Podium Presentation Guidelines -->
-                <div class="bg-white rounded-3xl border border-slate-200 p-6 sm:p-8 shadow-sm flex flex-col">
-                    <div class="flex items-center gap-3.5 mb-5 pb-4 border-b border-slate-100">
-                        <div class="w-12 h-12 rounded-2xl bg-[#0E1E41] text-white flex items-center justify-center shrink-0">
-                            <i class="fa-solid fa-microphone-lines text-xl text-[#C0809A]"></i>
-                        </div>
-                        <div>
-                            <h3 class="text-xl font-extrabold text-[#0E1E41]">1. Verbal/Podium Presentation Guidelines</h3>
-                        </div>
-                    </div>
-                    <p class="text-sm text-slate-600 mb-5">
-                        Detailed instructions for authors whose abstracts are accepted for oral or podium presentations, including:
-                    </p>
-                    <div class="space-y-3 flex-grow">
-                        <div class="p-3.5 rounded-xl bg-[#F5F7FA] border border-slate-200/70">
-                            <div class="font-bold text-[#0E1E41] text-sm flex items-center gap-2">
-                                <i class="fa-solid fa-file-powerpoint text-[#C0809A]"></i>
-                                Presentation Format
-                            </div>
-                            <p class="text-xs sm:text-sm text-slate-600 mt-1">Required file format (e.g., PowerPoint/PPT or PPTX).</p>
-                        </div>
-                        <div class="p-3.5 rounded-xl bg-[#F5F7FA] border border-slate-200/70">
-                            <div class="font-bold text-[#0E1E41] text-sm flex items-center gap-2">
-                                <i class="fa-solid fa-table-columns text-[#4E6690]"></i>
-                                Slide Format
-                            </div>
-                            <p class="text-xs sm:text-sm text-slate-600 mt-1">Recommended slide structure and any specific formatting requirements.</p>
-                        </div>
-                        <div class="p-3.5 rounded-xl bg-[#F5F7FA] border border-slate-200/70">
-                            <div class="font-bold text-[#0E1E41] text-sm flex items-center gap-2">
-                                <i class="fa-solid fa-expand text-[#C0809A]"></i>
-                                Slide Aspect Ratio
-                            </div>
-                            <p class="text-xs sm:text-sm text-slate-600 mt-1">Required presentation dimensions (e.g., 16:9 widescreen).</p>
-                        </div>
-                        <div class="p-3.5 rounded-xl bg-[#F5F7FA] border border-slate-200/70">
-                            <div class="font-bold text-[#0E1E41] text-sm flex items-center gap-2">
-                                <i class="fa-regular fa-clock text-[#4E6690]"></i>
-                                Presentation Duration
-                            </div>
-                            <p class="text-xs sm:text-sm text-slate-600 mt-1">Allocated presentation time, including the Q&A session, if applicable.</p>
-                        </div>
-                        <div class="p-3.5 rounded-xl bg-[#F5F7FA] border border-slate-200/70">
-                            <div class="font-bold text-[#0E1E41] text-sm flex items-center gap-2">
-                                <i class="fa-solid fa-upload text-[#C0809A]"></i>
-                                Submission Requirements
-                            </div>
-                            <p class="text-xs sm:text-sm text-slate-600 mt-1">Instructions and deadlines for submitting presentation slides prior to the conference (Deadline: <strong class="text-[#0E1E41]">July, 26th 2027</strong>).</p>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Card 2: E-Poster Presentation Guidelines -->
-                <div class="bg-white rounded-3xl border border-slate-200 p-6 sm:p-8 shadow-sm flex flex-col">
-                    <div class="flex items-center gap-3.5 mb-5 pb-4 border-b border-slate-100">
-                        <div class="w-12 h-12 rounded-2xl bg-[#4E6690] text-white flex items-center justify-center shrink-0">
-                            <i class="fa-solid fa-tablet-screen-button text-xl text-white"></i>
-                        </div>
-                        <div>
-                            <h3 class="text-xl font-extrabold text-[#0E1E41]">2. E-Poster Presentation Guidelines</h3>
-                        </div>
-                    </div>
-                    <p class="text-sm text-slate-600 mb-5">
-                        Official guidelines for authors whose abstracts are accepted for e-poster presentations, including:
-                    </p>
-                    <div class="space-y-3 flex-grow">
-                        <div class="p-3.5 rounded-xl bg-[#F5F7FA] border border-slate-200/70">
-                            <div class="font-bold text-[#0E1E41] text-sm flex items-center gap-2">
-                                <i class="fa-solid fa-file-pdf text-[#C0809A]"></i>
-                                File Format
-                            </div>
-                            <p class="text-xs sm:text-sm text-slate-600 mt-1">Required file format (e.g., PDF, JPEG, or other specified formats).</p>
-                        </div>
-                        <div class="p-3.5 rounded-xl bg-[#F5F7FA] border border-slate-200/70">
-                            <div class="font-bold text-[#0E1E41] text-sm flex items-center gap-2">
-                                <i class="fa-solid fa-ruler-combined text-[#4E6690]"></i>
-                                Poster Dimensions
-                            </div>
-                            <p class="text-xs sm:text-sm text-slate-600 mt-1">Required poster size and orientation (portrait or landscape).</p>
-                        </div>
-                        <div class="p-3.5 rounded-xl bg-[#F5F7FA] border border-slate-200/70">
-                            <div class="font-bold text-[#0E1E41] text-sm flex items-center gap-2">
-                                <i class="fa-solid fa-crop-simple text-[#C0809A]"></i>
-                                Resolution and Layout
-                            </div>
-                            <p class="text-xs sm:text-sm text-slate-600 mt-1">Recommended resolution, font size, and layout specifications to ensure readability on digital displays.</p>
-                        </div>
-                        <div class="p-3.5 rounded-xl bg-[#F5F7FA] border border-slate-200/70">
-                            <div class="font-bold text-[#0E1E41] text-sm flex items-center gap-2">
-                                <i class="fa-solid fa-object-group text-[#4E6690]"></i>
-                                E-Poster Template
-                            </div>
-                            <p class="text-xs sm:text-sm text-slate-600 mt-1">An official e-poster template to be provided for authors to ensure a consistent presentation format.</p>
-                        </div>
-                        <div class="p-3.5 rounded-xl bg-[#F5F7FA] border border-slate-200/70">
-                            <div class="font-bold text-[#0E1E41] text-sm flex items-center gap-2">
-                                <i class="fa-solid fa-cloud-arrow-up text-[#C0809A]"></i>
-                                Submission Requirements
-                            </div>
-                            <p class="text-xs sm:text-sm text-slate-600 mt-1">Instructions, submission platform, and deadline for uploading the final e-poster (Deadline: <strong class="text-[#0E1E41]">July, 26th 2027</strong>).</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Advance Availability Notice Banner -->
-            <div class="mt-6 bg-[#EEF2F8] border border-[#4E6690]/30 rounded-2xl p-4 sm:p-5 flex items-center gap-3 text-[#0E1E41] text-sm">
-                <i class="fa-solid fa-circle-info text-lg text-[#C0809A] shrink-0"></i>
-                <p class="font-medium">
-                    All presentation guidelines and templates should be made available to accepted authors in advance to allow sufficient time for preparation and submission.
-                </p>
-            </div>
-        </section>
-
-    </main>
-
-    <!-- Contact & Footer Section -->
-    <footer id="contact" class="bg-[#09142C] text-slate-300 border-t border-[#4E6690]/30 mt-16">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-            <div class="bg-gradient-to-r from-[#0E1E41] via-[#172E5E] to-[#4E6690] border border-[#C0809A]/35 rounded-3xl p-6 sm:p-8 mb-10 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6">
-                <div class="space-y-2 max-w-2xl">
-                    <p class="text-sm text-slate-200 leading-relaxed">
-                        Please contact <span class="text-[#F2C6D7] font-semibold">ashno2027@pharma-pro.com</span> with any questions regarding ASHNO Policy on Owner/Employee of Ineligible Companies or abstract submission compliance.
-                    </p>
-                </div>
-
-                <div class="flex flex-wrap items-center gap-3 w-full lg:w-auto">
-                    <a href="mailto:ashno2027@pharma-pro.com" class="btn bg-white hover:bg-[#EEF2F8] text-[#0E1E41] border-none rounded-xl font-bold normal-case flex-1 sm:flex-initial">
-                        <i class="fa-solid fa-paper-plane text-[#4E6690]"></i>
-                        <span>ashno2027@pharma-pro.com</span>
-                    </a>
-                </div>
-            </div>
-
-            <div class="flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400 pt-4 border-t border-white/10">
-                <div class="flex items-center gap-2.5">
-                    <div class="w-7 h-7 rounded-lg bg-[#C0809A]/20 border border-[#C0809A]/40 flex items-center justify-center text-[#C0809A]">
-                        <i class="fa-solid fa-microscope"></i>
-                    </div>
-                    <span class="font-bold text-white">ASHNO 2027 Annual Meeting</span>
-                    <span>•</span>
-                    <span>August 5th – 8th, 2027</span>
-                </div>
-                <div>
-                    Official Abstract Submission Rules and Guidelines Document
-                </div>
-            </div>
+          </div>
         </div>
-    </footer>
+      </section>
 
-    <!-- Hidden textarea for reliable iframe clipboard copying -->
-    <textarea id="clipboardHelper" class="sr-only" aria-hidden="true"></textarea>
+      <!-- 3. DESKRIPSI TEMA -->
+      <section class="max-w-[520px] mb-5">
+        <p class="text-xs sm:text-sm text-gray-800 font-medium leading-relaxed">
+          Under the theme <span class="italic text-ashno-rose font-semibold">"Sea to Summit: Innovation, Bridging Gaps and Driving Change,"</span> we invite established experts, emerging leaders, and passionate clinicians from across the globe to express their interest in contributing to our scientific programme.
+        </p>
+      </section>
 
-    <script>
-// ... existing code ... -->
-            filtered.forEach(({ topic, index }) => {
-                const card = document.createElement('button');
-                card.type = 'button';
-                card.onclick = () => copyTextWithToast(topic, `Copied topic: "${topic}"`);
-                card.className = 'group text-left p-3.5 rounded-2xl bg-[#F5F7FA] hover:bg-[#FAF2F5] border border-slate-200/80 hover:border-[#C0809A] transition-all flex items-start justify-between gap-3 focus:outline-none focus:ring-2 focus:ring-[#4E6690]';
-                
-                const formattedIndex = String(index).padStart(2, '0');
-                card.innerHTML = `
-                    <div class="flex items-start gap-3">
-                        <span class="text-xs font-extrabold px-2 py-1 rounded-lg bg-white border border-slate-200 text-[#0E1E41] group-hover:bg-[#0E1E41] group-hover:text-white group-hover:border-[#0E1E41] transition-colors shrink-0">
-                            ${formattedIndex}
-                        </span>
-                        <span class="text-sm font-semibold text-slate-800 group-hover:text-[#0E1E41] leading-snug pt-0.5">
-                            ${topic}
-                        </span>
-                    </div>
-                    <i class="fa-regular fa-copy text-xs text-slate-300 group-hover:text-[#C0809A] transition-colors pt-1 shrink-0"></i>
-                `;
-                topicsGrid.appendChild(card);
-            });
-        }
-// ... existing code ... -->
-        // AI Policy Tabs Switcher
-        const aiTabBtns = document.querySelectorAll('.ai-tab-btn');
-        const aiTabPanels = document.querySelectorAll('.ai-tab-panel');
+      <!-- 4. DAFTAR PELUANG PARTISIPASI (daisyUI Card Putih) -->
+      <section class="max-w-[540px] mb-5">
+        <div class="card bg-white/95 backdrop-blur-sm shadow-sm rounded-2xl border border-white">
+          <div class="card-body p-5 sm:p-6">
+            <h3 class="font-heading font-bold text-lg sm:text-xl text-ashno-purple mb-2">
+              Opportunities for participation include:
+            </h3>
+            <ol class="list-decimal list-inside space-y-1.5 text-sm sm:text-base font-semibold text-gray-700">
+              <li>Scientific lectures and panel discussions</li>
+              <li>Surgical video demonstrations - How I Do It</li>
+              <li>Instructional courses and hands-on workshops</li>
+              <li>Cadaveric dissection workshops</li>
+            </ol>
+          </div>
+        </div>
+      </section>
 
-        aiTabBtns.forEach(btn => {
-            btn.addEventListener('click', () => {
-                const targetTab = btn.getAttribute('data-ai-tab');
+      <!-- 5. INFORMASI TAMBAHAN -->
+      <section class="max-w-[520px] space-y-3 mb-6 text-xs sm:text-sm text-gray-800 font-medium leading-relaxed">
+        <p>
+          We particularly welcome contributions showcasing novel surgical techniques, practical clinical innovations, multidisciplinary approaches, and solutions for resource-constrained healthcare settings.
+        </p>
+        <p>
+          Expressions of interest will be reviewed by the Scientific Committee based on expertise, originality, scientific merit, and alignment with the congress programme. Submission does not guarantee faculty appointment.
+        </p>
+      </section>
 
-                // Reset all tab buttons
-                aiTabBtns.forEach(b => {
-                    b.classList.remove('bg-[#0E1E41]', 'bg-[#C0809A]', 'text-white', 'shadow-sm', 'font-bold');
-                    b.classList.add('bg-transparent', 'font-semibold');
-                    if (b.getAttribute('data-ai-tab') === 'prohibited') {
-                        b.classList.add('text-[#8A4A64]');
-                    } else {
-                        b.classList.add('text-[#0E1E41]');
-                    }
-                });
+      <!-- 6. CALL TO ACTION & QR CODES -->
+      <section class="grid grid-cols-1 md:grid-cols-12 gap-5 items-end mb-8">
+        
+        <!-- Teks Ajakan & Link Form -->
+        <div class="md:col-span-6 space-y-3">
+          <p class="text-xs sm:text-sm italic text-ashno-purple font-medium leading-relaxed">
+            Share your expertise. Inspire the next generation. Shape the future of head and neck oncology. Submit your expression of interest before <span class="font-bold">January 31st 2027</span>, by completing the form at the link below or scan barcode submission:
+          </p>
+          
+          <a href="https://forms.gle/13k3HdQmoZVBLv1b7" target="_blank" 
+             class="block bg-white hover:bg-gray-50 transition text-gray-900 font-semibold text-xs sm:text-sm py-2.5 px-4 rounded-xl shadow border border-gray-200 text-center break-all">
+            https://forms.gle/13k3HdQmoZVBLv1b7
+          </a>
+        </div>
 
-                // Activate clicked tab button
-                btn.classList.remove('bg-transparent', 'text-[#0E1E41]', 'text-[#8A4A64]', 'font-semibold');
-                btn.classList.add('text-white', 'shadow-sm', 'font-bold');
-                if (targetTab === 'prohibited') {
-                    btn.classList.add('bg-[#C0809A]');
-                } else {
-                    btn.classList.add('bg-[#0E1E41]');
-                }
+        <!-- QR Codes Kanan -->
+        <div class="md:col-span-6 flex items-stretch justify-start md:justify-end gap-4">
+          
+          <!-- QR Submission -->
+          <div class="bg-ashno-rose/85 p-2.5 rounded-xl shadow-md text-center w-36 flex flex-col items-center justify-between">
+            <div class="bg-white p-1.5 rounded-lg w-full aspect-square flex items-center justify-center">
+              <!-- Ganti src dengan gambar QR asli -->
+              <img src="https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=https://forms.gle/13k3HdQmoZVBLv1b7" alt="QR Submission" class="w-full h-full object-contain">
+            </div>
+            <span class="text-white text-[11px] font-medium mt-2 leading-tight">Scan QR for<br>Submission</span>
+          </div>
 
-                // Show matching panel
-                aiTabPanels.forEach(panel => {
-                    if (panel.id === `ai-panel-${targetTab}`) {
-                        panel.classList.remove('hidden');
-                    } else {
-                        panel.classList.add('hidden');
-                    }
-                });
-            });
-        });
-// ... existing code ... -->
+          <!-- QR Registration -->
+          <div class="bg-ashno-navy/90 p-2.5 rounded-xl shadow-md text-center w-36 flex flex-col items-center justify-between">
+            <div class="bg-white p-1.5 rounded-lg w-full aspect-square flex items-center justify-center">
+              <!-- Ganti src dengan gambar QR asli -->
+              <img src="https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=https://ashno2027.org" alt="QR Registration" class="w-full h-full object-contain">
+            </div>
+            <span class="text-white text-[11px] font-medium mt-2 leading-tight">Scan QR for Registration</span>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- 7. FOOTER: Kontak Sekretariat -->
+      <footer class="pt-4 border-t border-ashno-purple/20 flex flex-col sm:flex-row sm:items-end justify-between gap-4 text-ashno-navy">
+        <div>
+          <div class="text-xs font-bold text-gray-800 mb-0.5">Secretariat <span class="text-ashno-navy font-extrabold">ASHNO 2027</span></div>
+          <div class="flex flex-wrap items-center gap-x-4 gap-y-1 text-xs sm:text-sm font-medium">
+            <span class="font-bold text-gray-900 text-base mr-1">Ms. Nova</span>
+            <a href="tel:+6282277832431" class="flex items-center gap-1.5 hover:underline">
+              <i class="fa-solid fa-mobile-screen-button text-ashno-rose"></i> +62 822-7783-2431
+            </a>
+            <a href="tel:+622163869502" class="flex items-center gap-1.5 hover:underline">
+              <i class="fa-solid fa-phone text-ashno-rose"></i> +62 21-6386-9502
+            </a>
+            <a href="mailto:ashno2027@pharma-pro.com" class="flex items-center gap-1.5 hover:underline">
+              <i class="fa-solid fa-envelope text-ashno-rose"></i> ashno2027@pharma-pro.com
+            </a>
+          </div>
+        </div>
+
+        <a href="https://ashno2027.org" target="_blank" class="flex items-center gap-2 font-heading font-bold text-sm sm:text-base text-white bg-ashno-navy/80 sm:bg-transparent sm:text-ashno-navy px-3 py-1.5 sm:p-0 rounded-lg self-start sm:self-auto hover:opacity-80 transition">
+          <span>ashno2027.org</span>
+          <i class="fa-solid fa-globe text-lg"></i>
+        </a>
+      </footer>
+
+    </div>
+  </div>
+
+</body>
+</html>

@@ -109,6 +109,11 @@
             </a>
         </li>
         <li>
+            <a href="/expression-of-interest" wire:navigate
+                class="{{ request()->is('expression-of-interest') ? 'text-[#C0809A]' : 'text-gray-800' }} hover:text-fuchsia-800 hover:underline">Expression of Interest
+            </a>
+        </li>
+        <li>
             <a href="/sponsorship" wire:navigate
                 class="{{ request()->is('sponsorship') ? 'text-[#C0809A]' : 'text-gray-800' }} hover:text-fuchsia-800 hover:underline">Become a Sponsor
             </a>

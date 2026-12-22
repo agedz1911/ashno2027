@@ -40,3 +40,4 @@ Route::get('/visiting', Visiting::class)->name('visiting');
 // Route::get('/wfns-congress-2027', AseanRegion::class)->name('wfns-congress-2027');
 Route::get('/sponsorship', Sponsor::class)->name('sponsorship');
 Route::get('/art-competition', \App\Livewire\Pages\ArtCompetition::class)->name('art-competition');
+Route::get('/expression-of-interest', \App\Livewire\Pages\Eoi::class)->name('expression-of-interest');
