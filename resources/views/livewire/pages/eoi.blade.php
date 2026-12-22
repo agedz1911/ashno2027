@@ -54,8 +54,6 @@
                 <ol class="mt-6 grid list-decimal gap-3 pl-5 text-base font-semibold leading-7 text-gray-700 marker:text-[#a75f7d] sm:grid-cols-2 sm:gap-x-10 sm:gap-y-4">
                     <li>Scientific lectures and panel discussions</li>
                     <li>Surgical video demonstrations - How I Do It</li>
-                    <li>Instructional courses and hands-on workshops</li>
-                    <li>Cadaveric dissection workshops</li>
                 </ol>
             </section>
 
@@ -87,7 +85,6 @@
                             </div>
                             <span class="mt-3 text-xs font-semibold leading-snug">Scan QR for<br>Submission</span>
                         </div>
-                        
                     </div>
                 </div>
             </section>
